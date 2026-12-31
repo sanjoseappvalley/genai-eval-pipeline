@@ -1,0 +1,7 @@
+google-genai
+tenacity
+pydantic
+scikit-learn
+scipy
+numpy
+python-dotenv

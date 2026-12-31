@@ -1,0 +1,60 @@
+{
+  "sample_size_total": 25,
+  "sample_size_human_eval": 18,
+  "cohens_kappa_quadratic": {
+    "prompt_adherence": 0.078,
+    "ocr_text_accuracy": 0.0
+  },
+  "scores_95_ci": {
+    "prompt_adherence": {
+      "mean": 3.48,
+      "ci_low": 3.04,
+      "ci_high": 4.0
+    },
+    "ocr_text_accuracy": {
+      "mean": 3.16,
+      "ci_low": 2.64,
+      "ci_high": 3.8
+    }
+  },
+  "failure_clusters": {
+    "cluster_1": {
+      "count": 1,
+      "tags": [
+        "Spelling/Typo Error"
+      ],
+      "sample_ids": [
+        11
+      ]
+    },
+    "cluster_2": {
+      "count": 9,
+      "tags": [
+        "Missing Required Text",
+        "Spelling/Typo Error",
+        "Incomplete Text Rendering",
+        "Garbled ASCII Output"
+      ],
+      "sample_ids": [
+        2,
+        5,
+        41,
+        13,
+        18
+      ]
+    },
+    "cluster_3": {
+      "count": 5,
+      "tags": [
+        "Spelling/Typo Error"
+      ],
+      "sample_ids": [
+        1,
+        3,
+        9,
+        15,
+        16
+      ]
+    }
+  }
+}
